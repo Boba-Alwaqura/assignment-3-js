@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bookmarker</title>
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=PT+Sans+Caption&family=Righteous&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Bookmarker</h1>
+    <hr />
+    <p class="caption">
+      <i class="fa-solid fa-bookmark"></i>
+      Bookmark your favorite sites
+      <i class="fa-solid fa-bookmark"></i>
+    </p>
+
+    <div class="form">
+      <label for="bookmarkName">
+        <i class="fa-solid fa-book"></i>
+        Site Name
+      </label>
+      <div class="input-box">
+        <input type="text" id="bookmarkName" placeholder="Bookmark Name" />
+        <i id="nameIcon" class="fa-solid fa-circle-xmark icon"></i>
+      </div>
+
+      <label for="bookmarkURL">
+        <i class="fa-solid fa-link"></i>
+        Site URL
+      </label>
+      <div class="input-box">
+        <input type="text" id="bookmarkURL" placeholder="Website URL" />
+        <i id="urlIcon" class="fa-solid fa-circle-xmark icon"></i>
+      </div>
+
+      <button id="submitBtn">Submit</button>
+    </div>
+
+    <hr />
+
+    <table>
+      <thead>
+        <tr>
+          <th>Index</th>
+          <th>Website Name</th>
+          <th>Visit</th>
+          <th>Delete</th>
+        </tr>
+      </thead>
+      <tbody id="tableBody"></tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
